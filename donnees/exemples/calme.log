@@ -1,0 +1,12 @@
+Dec 23 08:30:02 web-01 systemd[1]: Starting Daily apt download activities...
+Dec 23 08:30:10 web-01 systemd[1]: Finished Daily apt download activities.
+Dec 23 08:30:41 web-01 sshd[501]: Accepted publickey for alice from 192.0.2.14 port 51022 ssh2: ED25519 SHA256:abc
+Dec 23 08:30:41 web-01 sshd[501]: pam_unix(sshd:session): session opened for user alice by (uid=0)
+Dec 23 08:31:03 web-01 nginx: 198.51.100.23 - - "GET / HTTP/1.1" 200 5120 "-" "Mozilla/5.0"
+Dec 23 08:31:04 web-01 nginx: 198.51.100.23 - - "GET /style.css HTTP/1.1" 200 2210 "-" "Mozilla/5.0"
+Dec 23 08:31:23 web-01 sshd[540]: Failed password for alice from 192.0.2.14 port 51030 ssh2
+Dec 23 08:31:29 web-01 sshd[540]: Accepted password for alice from 192.0.2.14 port 51030 ssh2
+Dec 23 08:32:13 web-01 CRON[612]: (root) CMD (/usr/local/bin/backup.sh)
+Dec 23 08:33:43 web-01 backup.sh[612]: backup completed successfully in 88 seconds, 4120 files
+Dec 23 08:33:55 web-01 certbot[655]: Certificate not yet due for renewal
+Dec 23 08:34:35 web-01 sshd[501]: pam_unix(sshd:session): session closed for user alice

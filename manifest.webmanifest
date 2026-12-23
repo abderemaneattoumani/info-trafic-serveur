@@ -1,0 +1,2 @@
+{ "name": "Info trafic du serveur", "short_name": "Info trafic", "lang": "fr", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#0b3b86", "theme_color": "#0b3b86",
+  "icons": [{ "src": "icones/icone.svg", "sizes": "any", "type": "image/svg+xml" }, { "src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }] }

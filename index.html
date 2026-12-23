@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; manifest-src 'self'; connect-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types horsligne">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0b3b86">
+<title>Info trafic du serveur</title>
+<meta name="description" content="Une IA lit le journal d'un serveur, explique la panne avec des mots simples et propose une solution.">
+<link rel="icon" href="icones/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+<script src="js/page.js" type="module"></script>
+</head>
+<body>
+<header>
+  <div class="mur"><h1 data-t="titre">Info trafic du serveur</h1><button id="langue" type="button" lang="en">English</button></div>
+  <div class="plan"><ol id="ligne" aria-label="État du serveur"></ol></div>
+</header>
+<main>
+  <section id="lecture">
+    <p class="chapeau" data-t="chapeau">Collez le journal d'un serveur. L'IA lit chaque ligne, dit ce qui est en panne, pourquoi, et comment réparer.</p>
+    <p class="exemples"><span data-t="exemples">Essayer un exemple :</span>
+      <button type="button" data-ex="disque" data-t="ex1">Le site est en panne</button> <button type="button" data-ex="attaque" data-t="ex2">Des connexions bizarres</button> <button type="button" data-ex="reseau" data-t="ex3">Plus rien ne répond</button> <button type="button" data-ex="calme" data-t="ex4">Un matin ordinaire</button></p>
+    <label for="journal" data-t="journal">Journal du serveur</label>
+    <textarea id="journal" rows="14" spellcheck="false" autocomplete="off" autocapitalize="off" wrap="off"></textarea>
+    <div class="actions"><button id="lire" type="button" class="plein" data-t="lire">Lire le journal</button><button id="ouvrir" type="button" data-t="ouvrir">Ouvrir un fichier</button><input id="fichier" type="file" accept=".log,.txt,text/plain" hidden></div>
+    <p class="prive" data-t="prive">Le journal reste sur votre appareil. Rien n'est envoyé.</p>
+  </section>
+  <section id="info" aria-labelledby="annonce" aria-busy="true">
+    <h2 id="annonce" tabindex="-1"></h2>
+    <p id="suite"></p><p id="compte"></p>
+    <div id="incidents"></div>
+    <div id="rapport" hidden><button id="copier" type="button" data-t="copier">Copier le compte rendu</button><label><input id="masquer" type="checkbox" checked><span data-t="masquer">Masquer les adresses IP dans le compte rendu</span></label></div>
+  </section>
+  <section id="comment" aria-labelledby="t-comment">
+    <h2 id="t-comment" data-t="comment">Comment ça marche</h2>
+    <div><p data-t="c1">Un serveur note tout ce qu'il fait dans un journal. Quand quelque chose casse, la réponse est dedans, au milieu de milliers de lignes de jargon.</p>
+    <p data-t="c2">J'ai entraîné une IA sur ce genre de lignes. Chaque mot vote : « space » et « device » font pencher vers le disque, « password » et « failed » vers une tentative d'intrusion. Le plus gros total gagne. Les mots qui ont compté sont surlignés dans les preuves.</p>
+    <p data-t="c3">Ensuite, des règles claires relient les incidents : si le disque est plein avant que la base de données s'arrête, c'est sûrement lui la cause.</p>
+    <p id="c4"></p>
+    <p data-t="c5">Les conseils sont écrits à la main, pas inventés par l'IA. Lisez toujours une commande avant de la lancer.</p>
+    <p class="note"><span data-t="source">Une partie de l'apprentissage vient de LogHub, une collection publique de vrais journaux.</span> <a href="https://github.com/abderemaneattoumani/info-trafic-serveur" target="_blank" rel="noopener noreferrer" data-t="code">Lire le code</a> <a href="https://abderemaneattoumani.vercel.app/" data-t="auteur">Abdérémane Attoumani</a></p></div>
+  </section>
+</main>
+<p id="dit" role="status" class="lu"></p>
+</body>
+</html>

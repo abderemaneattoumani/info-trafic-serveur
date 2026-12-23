@@ -1,0 +1,12 @@
+Dec 23 14:02:11 app-03 nginx: 192.0.2.8 - - "GET / HTTP/1.1" 200 5120 "-" "Mozilla/5.0"
+Dec 23 14:02:25 app-03 systemd[1]: Finished Daily apt download activities.
+Dec 23 14:02:58 app-03 kernel: e1000e: eno1 NIC Link is Down
+Dec 23 14:02:59 app-03 NetworkManager[701]: device (eno1): state change: activated -> unavailable (reason 'carrier-changed')
+Dec 23 14:03:05 app-03 systemd-resolved[640]: Failed to resolve hostname api.exemple.fr: Try again
+Dec 23 14:03:08 app-03 node[1502]: Error: getaddrinfo EAI_AGAIN api.exemple.fr
+Dec 23 14:03:12 app-03 curl: Could not resolve host: deb.debian.org
+Dec 23 14:03:17 app-03 node[1502]: connect to 198.51.100.20 port 443: Network is unreachable
+Dec 23 14:03:26 app-03 nginx: connect() failed (113: No route to host) while connecting to upstream, client: 192.0.2.8, server: exemple.fr
+Dec 23 14:03:28 app-03 nginx: 192.0.2.8 - - "GET /api/produits HTTP/1.1" 502 157 "-" "Mozilla/5.0"
+Dec 23 14:03:35 app-03 nginx: 192.0.2.31 - - "GET / HTTP/1.1" 502 157 "-" "Mozilla/5.0"
+Dec 23 14:04:23 app-03 dhclient[733]: No DHCPOFFERS received.

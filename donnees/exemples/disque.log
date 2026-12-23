@@ -1,0 +1,18 @@
+Dec 23 03:10:00 web-01 CRON[8121]: (root) CMD (/usr/local/bin/backup.sh)
+Dec 23 03:10:04 web-01 systemd[1]: Started Rotate log files.
+Dec 23 03:11:05 web-01 sshd[8140]: Accepted publickey for alice from 192.0.2.14 port 51022 ssh2: ED25519 SHA256:abc
+Dec 23 03:11:14 web-01 sshd[8140]: pam_unix(sshd:session): session opened for user alice by (uid=0)
+Dec 23 03:12:06 web-01 df-check[8155]: filesystem /var is 98% full
+Dec 23 03:12:47 web-01 backup.sh[8121]: tar: /var/backups/site.tar: Wrote only 6144 of 10240 bytes: No space left on device
+Dec 23 03:12:49 web-01 rsyslogd: file /var/log/syslog: No space left on device
+Dec 23 03:13:00 web-01 mysqld[912]: Disk is full writing './shop/commandes.MYD' (Errcode: 28 "No space left on device")
+Dec 23 03:13:05 web-01 mysqld[912]: InnoDB: Write to file ./ib_logfile0 failed: No space left on device
+Dec 23 03:13:08 web-01 systemd[1]: mysql.service: Main process exited, code=exited, status=1/FAILURE
+Dec 23 03:13:08 web-01 systemd[1]: mysql.service: Failed with result 'exit-code'.
+Dec 23 03:13:14 web-01 php-fpm[1033]: SQLSTATE[HY000] [2002] Connection refused
+Dec 23 03:13:15 web-01 php-fpm[1033]: Can't connect to local MySQL server through socket '/run/mysqld/mysqld.sock' (2)
+Dec 23 03:13:16 web-01 nginx: 198.51.100.23 - - "GET /panier HTTP/1.1" 500 177 "-" "Mozilla/5.0"
+Dec 23 03:13:18 web-01 nginx: 198.51.100.41 - - "GET / HTTP/1.1" 500 177 "-" "Mozilla/5.0"
+Dec 23 03:13:21 web-01 nginx: 198.51.100.7 - - "POST /commande HTTP/1.1" 500 177 "-" "Mozilla/5.0"
+Dec 23 03:13:41 web-01 systemd[1]: mysql.service: Start request repeated too quickly.
+Dec 23 03:13:49 web-01 nginx: 198.51.100.23 - - "GET /panier HTTP/1.1" 500 177 "-" "Mozilla/5.0"

@@ -1,0 +1,21 @@
+Dec 23 23:41:07 srv-02 systemd[1]: Started OpenSSH server daemon.
+Dec 23 23:41:37 srv-02 CRON[2210]: (root) CMD (test -x /usr/sbin/anacron)
+Dec 23 23:41:39 srv-02 sshd[2300]: Failed password for root from 203.0.113.66 port 40000 ssh2
+Dec 23 23:41:41 srv-02 sshd[2301]: Failed password for root from 203.0.113.66 port 40037 ssh2
+Dec 23 23:41:43 srv-02 sshd[2302]: Failed password for invalid user admin from 203.0.113.66 port 40074 ssh2
+Dec 23 23:41:45 srv-02 sshd[2303]: Failed password for root from 203.0.113.66 port 40111 ssh2
+Dec 23 23:41:47 srv-02 sshd[2304]: Failed password for invalid user test from 203.0.113.66 port 40148 ssh2
+Dec 23 23:41:49 srv-02 sshd[2305]: Failed password for invalid user oracle from 203.0.113.66 port 40185 ssh2
+Dec 23 23:41:51 srv-02 sshd[2306]: Failed password for root from 203.0.113.66 port 40222 ssh2
+Dec 23 23:41:53 srv-02 sshd[2307]: Failed password for invalid user ubuntu from 203.0.113.66 port 40259 ssh2
+Dec 23 23:41:55 srv-02 sshd[2308]: Failed password for root from 203.0.113.66 port 40296 ssh2
+Dec 23 23:41:57 srv-02 sshd[2309]: Failed password for invalid user admin from 203.0.113.66 port 40333 ssh2
+Dec 23 23:41:59 srv-02 sshd[2310]: Failed password for root from 203.0.113.66 port 40370 ssh2
+Dec 23 23:42:01 srv-02 sshd[2311]: Failed password for root from 203.0.113.66 port 40407 ssh2
+Dec 23 23:42:02 srv-02 sshd[2312]: error: maximum authentication attempts exceeded for root from 203.0.113.66 port 40444 ssh2 [preauth]
+Dec 23 23:42:05 srv-02 sshd[2320]: Failed password for alice from 203.0.113.66 port 40500 ssh2
+Dec 23 23:42:07 srv-02 sshd[2321]: Failed password for alice from 203.0.113.66 port 40533 ssh2
+Dec 23 23:42:09 srv-02 sshd[2322]: Accepted password for alice from 203.0.113.66 port 40571 ssh2
+Dec 23 23:42:09 srv-02 sshd[2322]: pam_unix(sshd:session): session opened for user alice by (uid=0)
+Dec 23 23:42:34 srv-02 sudo: alice : user NOT in sudoers ; TTY=pts/1 ; PWD=/home/alice ; USER=root ; COMMAND=/bin/bash
+Dec 23 23:43:14 srv-02 nginx: 192.0.2.8 - - "GET / HTTP/1.1" 200 5120 "-" "Mozilla/5.0"
